@@ -21,6 +21,7 @@ which is where the time is saved.
 
 from pathlib import Path
 
+# Second-pass note: the rule's move is one print at the failure point, not a rewrite.
 RULE = (
     "When the error message points nowhere, stop trusting it: "
     "print the real value at the exact line that failed, and "
